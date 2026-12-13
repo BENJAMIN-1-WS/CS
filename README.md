@@ -2,7 +2,7 @@
 
 # C# · Data Structures Lab
 
-![C#](https://img.shields.io/badge/C%23-6741A7?style=flat-square) ![Data Structures](https://img.shields.io/badge/Data%20Structures-343F50?style=flat-square) ![Dotnet core](https://img.shields.io/badge/Dotnet%20core-485767?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-6741A7?style=flat-square) ![Data Structures](https://img.shields.io/badge/Data%20Structures-343F50?style=flat-square) ![.NET Core](https://img.shields.io/badge/.NET%20Core-485767?style=flat-square)
 
 **Trace how values move through linked nodes, queues, stacks and binary trees in a set of C# console exercises.**
 
